@@ -1,0 +1,1 @@
+QCBORでEAT payloadを作り、t_coseでCOSE_Sign1を生成するサンプル

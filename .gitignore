@@ -1,0 +1,20 @@
+# build artifacts
+build/
+*.o
+*.out
+*.elf
+*.exe
+
+# generated files
+*.cose
+*.bin
+*.der
+*.log
+
+# keys
+*.pem
+!sample/ec256-public.pem
+
+# editor
+.DS_Store
+.idea/

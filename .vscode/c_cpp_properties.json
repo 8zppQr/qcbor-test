@@ -1,0 +1,23 @@
+{
+  "configurations": [
+    {
+      "name": "Linux",
+      "includePath": [
+        "${workspaceFolder}/**",
+        "${workspaceFolder}/QCBOR/inc",
+        "${workspaceFolder}/QCBOR/inc/qcbor",
+        "${workspaceFolder}/t_cose/inc",
+        "${workspaceFolder}/t_cose/src",
+        "${workspaceFolder}/t_cose/crypto_adapters",
+        "${workspaceFolder}/ctoken/inc"
+      ],
+      "defines": [
+        "T_COSE_USE_OPENSSL_CRYPTO=1"
+      ],
+      "compilerPath": "/usr/bin/gcc",
+      "cStandard": "c11",
+      "intelliSenseMode": "linux-gcc-x64"
+    }
+  ],
+  "version": 4
+}
